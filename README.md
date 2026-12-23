@@ -177,7 +177,8 @@ See [`SECURITY.md`](SECURITY.md) for the full credential policy and what to do i
 
 Built by **Olawale Emmanuel Olaonipekun** as a capstone for the Axia Africa AI Automation programme.
 
-- Portfolio: [olawaleemmanuel09.github.io](https://olawaleemmanuel09.github.io)
+- Portfolio: [Laoni — Olawale Emmanuel Olaonipekun](https://laoni.ng/)
+- Project context: [SmartBook case study and delivery limitations](https://laoni.ng/work/smartbook-ai)
 - LinkedIn: [olawale-olaonipekun](https://www.linkedin.com/in/olawale-olaonipekun-0505303b4)
 - X: [@LaoniAI](https://x.com/LaoniAI)
 
